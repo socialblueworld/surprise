@@ -1,0 +1,6 @@
+{
+  "name": "Secret Countdown",
+  "description": "A cinematic, interactive romantic surprise platform featuring 3D scenes, an elapsed story counter, photo memories, custom soundscapes, and a private creator studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
